@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="I designed the levels and programmed the touch controls for a puzzle game where players step inside a toy they’ve just rebuilt.">
+<title>CUBE | Yilin Gu</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="inner.css">
+<script defer src="navigation.js"></script>
+<script defer src="case.js"></script>
+</head>
+<body class="page-cube">
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="container mast">
+<a class="brand" href="index.html" aria-label="Yilin Gu, home">Yilin Gu</a>
+<nav aria-label="Main"><a id="nav-work" href="work.html" aria-current="page">Work</a><a id="nav-cv" href="cv.html">CV</a><a id="nav-contact" href="contact.html">Contact<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16" stroke="currentColor" fill="none" stroke-width="1.7"/></svg></a></nav></div></header>
+<main id="main"><article class="container project" id="project-detail" data-project="cube">
+<a href="work.html" class="return line-link" data-return>Back to all work</a>
+<header class="case-opening">
+<div class="case-copy">
+<h1 id="d-title">CUBE</h1>
+<p id="d-hook">Yuwei Fei and I built a puzzle game in Unity. I designed the miniature worlds and wrote the C# interactions that let players assemble a broken toy, rotate it on screen and step inside.</p>
+<dl>
+<div class="outcome"><dt>Prototype</dt><dd>We built a playable prototype and tested how the infrared touch frame captured gestures on the installation screen.</dd></div>
+<div><dt>My role</dt><dd id="d-role">3D level designer and programmer</dd></div>
+<div><dt>Year</dt><dd id="d-year">2023</dd></div>
+</dl></div>
+<div id="d-media"><figure class="film"><div class="player" data-film="4GfWz99p-Ko"><img width="1280" height="720" class="case-image" src="media/cube-youtube-cover.webp" alt="CUBE game cover with Will and a colourful floating world." fetchpriority="high"><button class="button play" type="button" hidden><svg width="16" height="16" aria-hidden="true" fill="currentColor" viewBox="0 0 16 16"><path d="M3 1l11 7L3 15Z"/></svg>Play film</button></div>
+<figcaption><a class="line-link" href="https://www.youtube.com/watch?v=4GfWz99p-Ko" target="_blank" rel="noopener">Watch on YouTube</a></figcaption></figure></div></header>
+<div id="d-desc">
+<section class="essay storyboard">
+<div class="prose">
+<h2>A broken toy ties the worlds together</h2>
+<p>Annya dreams of repairing her favourite toy. A spirit named Will sends the player to look for the missing pieces. That simple goal carries the player through several changes in scale and perspective.</p>
+</div>
+<div class="pictures set-4">
+<figure><a class="enlarge" aria-label="Enlarge image. The opening dialogue in CUBE." href="media/cube-discovery.webp"><img width="865" height="719" loading="lazy" src="media/cube-discovery.webp" alt="The opening dialogue in CUBE."></a><figcaption>Will introduces the challenge.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. Early puzzle in the illustrated game world." href="media/cube-onboarding.webp"><img width="647" height="539" loading="lazy" src="media/cube-onboarding.webp" alt="Early puzzle in the illustrated game world."></a><figcaption>The player begins collecting fragments.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. Gameplay during the search for gems." href="media/cube-exploration.webp"><img width="647" height="538" loading="lazy" src="media/cube-exploration.webp" alt="Gameplay during the search for gems."></a><figcaption>Exploration opens up the search.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. The final scene in CUBE." href="media/cube-ending.webp"><img width="725" height="540" loading="lazy" src="media/cube-ending.webp" alt="The final scene in CUBE."></a><figcaption>Completing the challenges restores Annya’s toy.</figcaption></figure>
+</div>
+</section>
+<section class="essay">
+<div class="prose">
+<h2>Picking up the world</h2>
+<p>The first pieces sit in a flat illustration. Once the player puts them together, the object they’ve been looking for becomes the world they can turn and enter. I programmed the switch from tapping individual pieces to dragging the cube.</p>
+</div>
+<div class="pictures set-2">
+<figure><a class="enlarge" aria-label="Enlarge image. An illustrated room with hidden cube fragments." href="media/cube-transition-2d.webp"><img width="841" height="631" loading="lazy" src="media/cube-transition-2d.webp" alt="An illustrated room with hidden cube fragments."></a><figcaption>Collecting pieces in the room.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. The assembled cube shown as a miniature 3D world." href="media/cube-transition-cube.webp"><img width="842" height="629" loading="lazy" src="media/cube-transition-cube.webp" alt="The assembled cube shown as a miniature 3D world."></a><figcaption>Turning the assembled cube.</figcaption></figure>
+</div>
+</section>
+<section class="essay">
+<div class="prose">
+<h2>Finding a way through</h2>
+<p>Inside the village, I used paths between cottages to lead players towards the gems. On the islands I opened up the view. A bridge across the water gives players a direction even when their next destination is far away.</p>
+</div>
+<div class="pictures set-2">
+<figure><a class="enlarge" aria-label="Enlarge image. Village paths, wheat fields and cottages below mountains." href="media/cube-village-level.webp"><img width="845" height="630" loading="lazy" src="media/cube-village-level.webp" alt="Village paths, wheat fields and cottages below mountains."></a><figcaption>The village paths.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A wooden bridge between islands with palms and colourful vegetation." href="media/cube-island-level.webp"><img width="759" height="640" loading="lazy" src="media/cube-island-level.webp" alt="A wooden bridge between islands with palms and colourful vegetation."></a><figcaption>The island crossing.</figcaption></figure>
+</div>
+</section>
+<section class="essay touch-tests">
+<div class="prose">
+<h2>Testing the screen</h2>
+<p>I checked the infrared frame’s input in Unity with drawing and rotation tests. A tap only has to register once. A drag has to keep following a finger for as long as the player turns the cube.</p>
+</div>
+<div class="pictures set-3">
+<figure><a class="enlarge" aria-label="Enlarge image. A player at the touch installation alongside the game dialogue." href="media/cube-physical-dialogue.webp"><img width="1014" height="490" loading="lazy" src="media/cube-physical-dialogue.webp" alt="A player at the touch installation alongside the game dialogue."></a><figcaption>Advancing the conversation.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A player turning the cube at the infrared touch frame." href="media/cube-physical-rotation.webp"><img width="1012" height="492" loading="lazy" src="media/cube-physical-rotation.webp" alt="A player turning the cube at the infrared touch frame."></a><figcaption>Dragging to rotate the cube.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A player exploring the first-person environment on the installation." href="media/cube-physical-exploration.webp"><img width="993" height="488" loading="lazy" src="media/cube-physical-exploration.webp" alt="A player exploring the first-person environment on the installation."></a><figcaption>Navigating from the screen.</figcaption></figure>
+</div>
+</section>
+</div>
+<div class="next-project"><a href="work.html" class="line-link">All work</a>
+<a href="warroom-vr.html" class="next-title"><span>Next project</span><strong>Warroom VR</strong><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div></article>
+<dialog aria-label="Image viewer"><button type="button" class="button close">Close</button><img alt="" src="media/cube-youtube-cover.webp"></dialog></main>
+<footer><div class="container colophon">
+<div class="reach"><a class="email" href="mailto:gyilin1115@gmail.com">gyilin1115@gmail.com</a><p>Milan, Italy / Shanghai, China</p></div>
+<div class="endlinks"><a class="line-link" href="cv.html">CV</a><a class="line-link" href="https://www.linkedin.com/in/yilin-gu-83a210221/" target="_blank" rel="noopener">LinkedIn</a><a class="toplink" href="#top" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M12 22V2M4 10l8-8 8 8"/></svg></a></div>
+</div></footer>
+</body></html>

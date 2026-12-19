@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="A garden grows from a visitor’s pulse. I combined interactive hardware and a generative model to create an installation people can shape with a fingertip.">
+<title>Window of the Mind | Yilin Gu</title>
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="inner.css">
+<script defer src="navigation.js"></script>
+<script defer src="case.js"></script>
+</head>
+<body class="page-window-of-the-mind">
+<a class="skip" href="#main">Skip to content</a>
+<header id="top"><div class="container mast">
+<a class="brand" href="index.html" aria-label="Yilin Gu, home">Yilin Gu</a>
+<nav aria-label="Main"><a id="nav-work" href="work.html" aria-current="page">Work</a><a id="nav-cv" href="cv.html">CV</a><a id="nav-contact" href="contact.html">Contact<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20 20 4M4 4h16v16" stroke="currentColor" fill="none" stroke-width="1.7"/></svg></a></nav></div></header>
+<main id="main"><article class="container project" id="project-detail" data-project="window-of-the-mind">
+<a href="work.html" class="return line-link" data-return>Back to all work</a>
+<header class="case-opening">
+<div class="case-copy">
+<h1 id="d-title">Window of the Mind</h1>
+<p id="d-hook">For my master’s exhibition, I built an interactive installation that turns a visitor’s pulse into a garden. A landscape unique to each person appears between linen curtains.</p>
+<dl>
+<div class="outcome"><dt>Response</dt><dd>At the Winter Graduation Show, visitors described the feeling of creating the garden together with the machine.</dd></div>
+<div><dt>My role</dt><dd id="d-role">Interaction designer and creative technologist</dd></div>
+<div><dt>Year</dt><dd id="d-year">2023</dd></div>
+</dl></div>
+<div id="d-media"><figure class="film"><div class="player" data-film="sFqROWNBiCw"><img width="1720" height="1574" class="case-image" src="media/window-cover.webp" alt="A generated garden framed by linen curtains." fetchpriority="high"><button class="button play" type="button" hidden><svg width="16" height="16" aria-hidden="true" fill="currentColor" viewBox="0 0 16 16"><path d="M3 1l11 7L3 15Z"/></svg>Play film</button></div>
+<figcaption><a class="line-link" href="https://www.youtube.com/watch?v=sFqROWNBiCw" target="_blank" rel="noopener">Watch on YouTube</a><a class="line-link" href="https://doi.org/10.13140/RG.2.2.21113.24165" target="_blank" rel="noopener">Read thesis</a></figcaption></figure></div></header>
+<div id="d-desc">
+<section class="essay portraits">
+<div class="prose">
+<h2>A pause at the window</h2>
+<p>Visitors rested a fingertip on a sensor and sat quietly between readings. I designed the experience around that pause, giving each person a moment to notice their own heartbeat before the garden appeared.</p>
+<p>I wrote a Python application to compare the variation in time between heartbeats. The change between readings guided the mood of the landscape.</p>
+</div>
+<div class="pictures set-3">
+<figure><a class="enlarge" aria-label="Enlarge image. A laptop and the illuminated fingertip sensor used in the installation." href="media/window-pulse-sensor-setup.webp"><img width="946" height="1262" loading="lazy" src="media/window-pulse-sensor-setup.webp" alt="A laptop and the illuminated fingertip sensor used in the installation."></a><figcaption>The interactive hardware.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. The curtained projection in the exhibition space." href="media/window-exhibition-installation.webp"><img width="1202" height="1604" loading="lazy" src="media/window-exhibition-installation.webp" alt="The curtained projection in the exhibition space."></a><figcaption>The installation.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A close view of the generated garden between the curtains." href="media/window-projected-garden.webp"><img width="946" height="1260" loading="lazy" src="media/window-projected-garden.webp" alt="A close view of the generated garden between the curtains."></a><figcaption>The generated garden.</figcaption></figure>
+</div>
+</section>
+<section class="essay comparisons">
+<div class="prose">
+<h2>How a heartbeat becomes a landscape</h2>
+<p>I trained a pix2pix model on garden photographs paired with colour maps from the EDEN dataset. My software drew each visitor’s pulse trace onto a map, which the model then translated into a garden.</p>
+<p>In one garden, the line of a heartbeat becomes a fence. In another, it catches the light among the trees.</p>
+</div>
+<div class="pictures set-6">
+<figure><a class="enlarge" aria-label="Enlarge image. White pulse lines cross colour-coded regions of a garden." href="media/window-semantic-input-1.webp"><img width="245" height="245" loading="lazy" src="media/window-semantic-input-1.webp" alt="White pulse lines cross colour-coded regions of a garden."></a><figcaption>Pulse over a garden map.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. Pale sky and foliage above a row of narrow vertical forms." href="media/window-generated-garden-1.webp"><img width="248" height="248" loading="lazy" src="media/window-generated-garden-1.webp" alt="Pale sky and foliage above a row of narrow vertical forms."></a><figcaption>The line becomes a fence.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A pulse graph crosses a map of trees, flowers and a path." href="media/window-semantic-input-2.webp"><img width="245" height="245" loading="lazy" src="media/window-semantic-input-2.webp" alt="A pulse graph crosses a map of trees, flowers and a path."></a><figcaption>A dip in the trace.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A generated path winds between foliage and upright structures." href="media/window-generated-garden-2.webp"><img width="246" height="246" loading="lazy" src="media/window-generated-garden-2.webp" alt="A generated path winds between foliage and upright structures."></a><figcaption>Light through the trees.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A tree on the left frames another arrangement of colour regions and pulse lines." href="media/window-semantic-input-3.webp"><img width="243" height="243" loading="lazy" src="media/window-semantic-input-3.webp" alt="A tree on the left frames another arrangement of colour regions and pulse lines."></a><figcaption>A different tree line.</figcaption></figure>
+<figure><a class="enlarge" aria-label="Enlarge image. A soft, painterly garden with a tree against a pale sky." href="media/window-generated-garden-3.webp"><img width="244" height="240" loading="lazy" src="media/window-generated-garden-3.webp" alt="A soft, painterly garden with a tree against a pale sky."></a><figcaption>The resulting garden.</figcaption></figure>
+</div>
+</section>
+<section class="essay text-only">
+<div class="prose">
+<h2>Who gets to interpret a heartbeat?</h2>
+<p>The sensor could tell me how much time passed between heartbeats. Only the visitor knew what that time felt like.</p>
+<p>A garden can feel peaceful to one person and lonely to another. As interfaces become more sensitive to our bodies, I want to preserve that freedom of interpretation. The technology can shape the image and still leave the meaning to us.</p>
+</div>
+</section>
+</div>
+<div class="next-project"><a href="work.html" class="line-link">All work</a>
+<a href="cube.html" class="next-title"><span>Next project</span><strong>CUBE</strong><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M3 12h18m-8-8 8 8-8 8"/></svg></a></div></article>
+<dialog aria-label="Image viewer"><button type="button" class="button close">Close</button><img alt="" src="media/window-cover.webp"></dialog></main>
+<footer><div class="container colophon">
+<div class="reach"><a class="email" href="mailto:gyilin1115@gmail.com">gyilin1115@gmail.com</a><p>Milan, Italy / Shanghai, China</p></div>
+<div class="endlinks"><a class="line-link" href="cv.html">CV</a><a class="line-link" href="https://www.linkedin.com/in/yilin-gu-83a210221/" target="_blank" rel="noopener">LinkedIn</a><a class="toplink" href="#top" aria-label="Back to top"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.45" aria-hidden="true"><path d="M12 22V2M4 10l8-8 8 8"/></svg></a></div>
+</div></footer>
+</body></html>
